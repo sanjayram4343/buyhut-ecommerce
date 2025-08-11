@@ -1,0 +1,44 @@
+{
+  "name": "buyhut-ecommerce",
+  "version": "1.0.0",
+  "description": "BuyHut E-commerce Store - Modern Shopping Experience",
+  "main": "buyhut-server.js",
+  "scripts": {
+    "dev": "node buyhut-server.js",
+    "start": "node buyhut-server.js",
+    "dev:old": "npm-run-all --parallel dev:*",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "postinstall": "npm-run-all --parallel install:*",
+    "install:client": "cd client && npm install",
+    "install:server": "cd server && npm install",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohamedsamara/mern-ecommerce.git"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "mongoose",
+    "react",
+    "redux",
+    "redux-thunk",
+    "webpack"
+  ],
+  "author": "Mohamed Samara (https://github.com/mohamedsamara)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/mohamedsamara/mern-ecommerce/issues"
+  },
+  "homepage": "https://github.com/mohamedsamara/mern-ecommerce#readme",
+  "dependencies": {
+    "express": "^4.18.2",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "cross-env": "^5.2.1",
+    "npm-run-all": "^4.1.5"
+  }
+}
